@@ -1,6 +1,6 @@
 package com.playlist.controller;
 
-import com.playlist.spotify.SpotifyService;
+import com.playlist.service.SpotifyService;
 import com.playlist.spotify.dto.GenresResponse;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;

@@ -20,7 +20,6 @@ public class UsersConfig {
         return new BCryptPasswordEncoder();
     }
 
-    // Usuarios de prueba en memoria (migrar a DB cuando quieras)
     @Bean
     public UserDetailsService userDetailsService(PasswordEncoder encoder) {
         UserDetails admin = User.withUsername("admin")
